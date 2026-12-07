@@ -51,6 +51,7 @@ Journal Publications
 
 Talks
 ======
+* 2026 Korea–Viet Nam Financial Cooperation Forum, "Faster, Cheaper, More Inclusive: Payment Modernization and Cross-Border Connectivity", Hanoi, Viet Nam
 * 2025 제 3회 기후재정포럼 세미나 : 기후재정, 어떻게 조달할 것인가 [매거진한경](https://magazine.hankyung.com/business/article/202509117659b)
 * 2025 제5차 지속가능경제 정책협의회 [한국경제](https://www.hankyung.com/article/202505204470i) 
 * 2024 재생에너지 생산·사용 활성화 심포지엄 [세정신문](https://www.taxtimes.co.kr/news/article.html?no=264890)
