@@ -67,7 +67,7 @@ Talks
 * Summer School of Econometric Society in Singapore, 2018 [Program](https://imsarchives.nus.edu.sg/oldwww2/events/2018/dyna/vl.html)
 * 2018 Midwest Economic Association Annual Meeting, Evanston, IL [Program](https://mea.sites.grinnell.edu/wp-content/uploads/2021/05/2018-program-final-print-copy.pdf)
 * 2018 Annual International Industrial Organization Conference, Indianapolis, IN [Program](https://editorialexpress.com/conference/IIOC2018/program/IIOC2018.html)
-* 2017 Economic Science Association North American Meeting, Richmond, VA
+* 2017 Economic Science Association North American Meeting, Richmond, VA [Program](/files/ESA2017_Preliminary_Program.pdf)
 * 2017 Midwest Economic Association Annual Meeting, Cincinnati, OH [Program](https://mea.sites.grinnell.edu/wp-content/uploads/2024/07/Final-program-3-23-17.pdf)
 * 2017 Midwest Graduate Student Summit on Applied Economics and Regional Science, Columbus, OH
   
