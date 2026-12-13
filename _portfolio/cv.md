@@ -56,19 +56,19 @@ Talks
 * 2025 제5차 지속가능경제 정책협의회 [한국경제](https://www.hankyung.com/article/202505204470i) 
 * 2024 재생에너지 생산·사용 활성화 심포지엄 [세정신문](https://www.taxtimes.co.kr/news/article.html?no=264890)
 * 2024 Summer Conference of the Korea Academic Society of Industrial Organization, Kyoto, Japan
-* 2023 Australia-Korea Tax Symposium, Seoul, Republic of Korea
+* 2023 Australia-Korea Tax Symposium, Seoul, Republic of Korea [Program](https://crawford.anu.edu.au/sites/default/files/2025-02/program%20for%20web.pdf)
 * 2023 Asia-Pacific Economic Science Association Meeting, Seoul, Republic of Korea
 * 2021 Microeconomic Theory Seminar, Korea University, Seoul, South Korea
-* 2021 Annual Society for the Advancement of Economic Theory Conference, Seoul, South Korea
+* 2021 Annual Society for the Advancement of Economic Theory Conference, Seoul, South Korea [Program](https://saet.uiowa.edu/conferences/saet2021/)
 * 2021 Korea’s Allied Economic Associations Annual Meeting
-* 2019 Economic Science Association North American Meeting, Los Angeles, CA
+* 2019 Economic Science Association North American Meeting, Los Angeles, CA [Program](https://drive.google.com/file/d/1EtGq7AxAAm9OpY7E-6ehekNfXeaURsCC/view)
 * 2019 Nanjing International Conference on Game Theory
 * 2019 Stony Brook International Conference on Game Theory, Stony Brook, NY
-* Summer School of Econometric Society in Singapore, 2018
-* 2018 Midwest Economic Association Annual Meeting, Evanston, IL
-* 2018 Annual International Industrial Organization Conference, Indianapolis, IN
+* Summer School of Econometric Society in Singapore, 2018 [Program](https://imsarchives.nus.edu.sg/oldwww2/events/2018/dyna/vl.html)
+* 2018 Midwest Economic Association Annual Meeting, Evanston, IL [Program](https://mea.sites.grinnell.edu/wp-content/uploads/2021/05/2018-program-final-print-copy.pdf)
+* 2018 Annual International Industrial Organization Conference, Indianapolis, IN [Program](https://editorialexpress.com/conference/IIOC2018/program/IIOC2018.html)
 * 2017 Economic Science Association North American Meeting, Richmond, VA
-* 2017 Midwest Economic Association Annual Meeting, Cincinnati, OH
+* 2017 Midwest Economic Association Annual Meeting, Cincinnati, OH [Program](https://mea.sites.grinnell.edu/wp-content/uploads/2024/07/Final-program-3-23-17.pdf)
 * 2017 Midwest Graduate Student Summit on Applied Economics and Regional Science, Columbus, OH
   
 Teaching
