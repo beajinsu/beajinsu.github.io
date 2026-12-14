@@ -55,12 +55,12 @@ Talks
 * 2025 제 3회 기후재정포럼 세미나 : 기후재정, 어떻게 조달할 것인가 [매거진한경](https://magazine.hankyung.com/business/article/202509117659b)
 * 2025 제5차 지속가능경제 정책협의회 [한국경제](https://www.hankyung.com/article/202505204470i) 
 * 2024 재생에너지 생산·사용 활성화 심포지엄 [세정신문](https://www.taxtimes.co.kr/news/article.html?no=264890)
-* 2024 Summer Conference of the Korea Academic Society of Industrial Organization, Kyoto, Japan
+* 2024 Summer Conference of the Korea Academic Society of Industrial Organization, Kyoto, Japan [Program](/files/KASIO2024_Summer_Conference_Program.pdf)
 * 2023 Australia-Korea Tax Symposium, Seoul, Republic of Korea [Program](https://crawford.anu.edu.au/sites/default/files/2025-02/program%20for%20web.pdf)
-* 2023 Asia-Pacific Economic Science Association Meeting, Seoul, Republic of Korea
+* 2023 Asia-Pacific Economic Science Association Meeting, Seoul, Republic of Korea [Program](/files/APESA2023_Program.pdf)
 * 2021 Microeconomic Theory Seminar, Korea University, Seoul, South Korea
 * 2021 Annual Society for the Advancement of Economic Theory Conference, Seoul, South Korea [Program](https://saet.uiowa.edu/conferences/saet2021/)
-* 2021 Korea’s Allied Economic Associations Annual Meeting
+* 2021 Korea’s Allied Economic Associations Annual Meeting [Program](https://kea.ne.kr/kor/article/ATCLd2c59266e/1120)
 * 2019 Economic Science Association North American Meeting, Los Angeles, CA [Program](https://drive.google.com/file/d/1EtGq7AxAAm9OpY7E-6ehekNfXeaURsCC/view)
 * 2019 Nanjing International Conference on Game Theory
 * 2019 Stony Brook International Conference on Game Theory, Stony Brook, NY
