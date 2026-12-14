@@ -58,12 +58,12 @@ Talks
 * 2024 Summer Conference of the Korea Academic Society of Industrial Organization, Kyoto, Japan [Program](/files/KASIO2024_Summer_Conference_Program.pdf)
 * 2023 Australia-Korea Tax Symposium, Seoul, Republic of Korea [Program](https://crawford.anu.edu.au/sites/default/files/2025-02/program%20for%20web.pdf)
 * 2023 Asia-Pacific Economic Science Association Meeting, Seoul, Republic of Korea [Program](/files/APESA2023_Program.pdf)
-* 2021 Microeconomic Theory Seminar, Korea University, Seoul, South Korea
+* 2021 Microeconomic Theory Seminar, Korea University, Seoul, South Korea [Program](https://econ2.korea.ac.kr/econ/seminar/micro.do?mode=view&articleNo=349842)
 * 2021 Annual Society for the Advancement of Economic Theory Conference, Seoul, South Korea [Program](https://saet.uiowa.edu/conferences/saet2021/)
 * 2021 Korea’s Allied Economic Associations Annual Meeting [Program](https://kea.ne.kr/kor/article/ATCLd2c59266e/1120)
 * 2019 Economic Science Association North American Meeting, Los Angeles, CA [Program](https://drive.google.com/file/d/1EtGq7AxAAm9OpY7E-6ehekNfXeaURsCC/view)
 * 2019 Nanjing International Conference on Game Theory
-* 2019 Stony Brook International Conference on Game Theory, Stony Brook, NY
+* 2019 Stony Brook International Conference on Game Theory, Stony Brook, NY [Program](https://gtcenter.org/wp-content/uploads/2022/02/IC2019-Stony-Brook-Center-for-Game-Theory-gtcenter.org_.pdf)
 * Summer School of Econometric Society in Singapore, 2018 [Program](https://imsarchives.nus.edu.sg/oldwww2/events/2018/dyna/vl.html)
 * 2018 Midwest Economic Association Annual Meeting, Evanston, IL [Program](https://mea.sites.grinnell.edu/wp-content/uploads/2021/05/2018-program-final-print-copy.pdf)
 * 2018 Annual International Industrial Organization Conference, Indianapolis, IN [Program](https://editorialexpress.com/conference/IIOC2018/program/IIOC2018.html)
